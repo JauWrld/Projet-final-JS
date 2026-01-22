@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BabiBNB - Modifier une offre</title>
+
+    <!-- Tailwind CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flowbite CSS CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body class="bg-gray-50">
+    <!-- Navbar -->
+    <nav class="bg-white border-gray-200 shadow-sm">
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4"
+      >
+        <div class="flex items-center space-x-4">
+          <!-- Logo -->
+          <a href="index.html" class="flex flex-col items-center">
+            <div
+              class="flex items-center justify-center w-12 h-12 bg-blue-600 rounded-lg"
+            >
+              <svg
+                class="w-8 h-8 text-white"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+                ></path>
+              </svg>
+            </div>
+            <span class="text-xs font-semibold text-blue-600 mt-1"
+              >BABIBNB</span
+            >
+          </a>
+
+          <!-- Title Section -->
+          <div>
+            <h1
+              class="text-xl sm:text-2xl font-semibold text-gray-900 text-center"
+            >
+              Votre compagnon pour trouver l'hébergement idéal
+            </h1>
+            <p class="text-sm text-gray-600">
+              Nombre d'offres :
+              <span
+                class="bg-blue-600 text-white text-xs font-semibold px-2.5 py-0.5 rounded"
+                >3</span
+              >
+            </p>
+          </div>
+        </div>
+
+        <!-- Button -->
+        <button
+          type="button"
+          onclick="window.location.href='publication.html'"
+          class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 focus:outline-none"
+        >
+          Publier une offre
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="max-w-screen-xl mx-auto px-4 py-8 sm:py-12">
+      <div class="grid gap-6 lg:grid-cols-3">
+        <!-- Form Section (Left - 2/3) -->
+        <div class="lg:col-span-2">
+          <div class="bg-white border border-gray-200 rounded-lg shadow p-6">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">
+              MODIFIER UNE OFFRE : 3 PIÈCES ANGRÉ 8E TRANCHE
+            </h2>
+
+            <form>
+              <div class="grid gap-6 mb-6 md:grid-cols-2">
+                <!-- Type de bien -->
+                <div>
+                  <label
+                    for="type"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Type de bien <span class="text-red-600">*</span>
+                  </label>
+                  <select
+                    id="type"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  >
+                    <option selected>Studio</option>
+                    <option>Appartement</option>
+                    <option>Villa</option>
+                    <option>Chambre</option>
+                  </select>
+                </div>
+
+                <!-- Titre de l'offre -->
+                <div>
+                  <label
+                    for="titre"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Titre de l'offre <span class="text-red-600">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="titre"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                    value="3 pièces Angré 8e tranche"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Détails du bien -->
+              <div class="mb-6">
+                <label
+                  for="details"
+                  class="block mb-2 text-sm font-medium text-gray-900"
+                >
+                  Détails du bien <span class="text-red-600">*</span>
+                </label>
+                <textarea
+                  id="details"
+                  rows="4"
+                  class="block p-2.5 w-full text-sm text-gray-900 bg-gray-50 rounded-lg border border-gray-300 focus:ring-blue-500 focus:border-blue-500"
+                  required
+                >Bien situé et avec beaucoup d'avantages</textarea>
+              </div>
+
+              <div class="grid gap-6 mb-6 md:grid-cols-2">
+                <!-- Lien vers la photo -->
+                <div>
+                  <label
+                    for="photo"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Lien vers la photo du bien <span class="text-red-600">*</span>
+                  </label>
+                  <input
+                    type="url"
+                    id="photo"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                    value="https://images.unsplash.com/photo-1502672282"
+                    required
+                  />
+                </div>
+
+                <!-- Prix par mois -->
+                <div>
+                  <label
+                    for="prix"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Prix par mois (Fcfa) <span class="text-red-600">*</span>
+                  </label>
+                  <input
+                    type="number"
+                    id="prix"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                    value="800000"
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="grid gap-6 mb-6 md:grid-cols-2">
+                <!-- Commune -->
+                <div>
+                  <label
+                    for="commune"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Commune <span class="text-red-600">*</span>
+                  </label>
+                  <select
+                    id="commune"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                  >
+                    <option selected>Cocody</option>
+                    <option>Plateau</option>
+                    <option>Yopougon</option>
+                    <option>Abobo</option>
+                  </select>
+                </div>
+
+                <!-- Emplacement -->
+                <div>
+                  <label
+                    for="emplacement"
+                    class="block mb-2 text-sm font-medium text-gray-900"
+                  >
+                    Emplacement <span class="text-red-600">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="emplacement"
+                    class="bg-gray-50 border border-gray-300 text-gray-900 text-sm rounded-lg focus:ring-blue-500 focus:border-blue-500 block w-full p-2.5"
+                    value="Angré 8e tranche"
+                    required
+                  />
+                </div>
+              </div>
+
+              <!-- Submit Button -->
+              <button
+                type="submit"
+                class="w-full text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:outline-none focus:ring-blue-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center"
+              >
+                Modifier l'offre
+              </button>
+            </form>
+          </div>
+        </div>
+
+        <!-- Offers List Section (Right - 1/3) -->
+        <div class="lg:col-span-1">
+          <div class="space-y-4">
+            <!-- Offer Card 1 -->
+            <div class="bg-white border border-gray-200 rounded-lg shadow p-4">
+              <h5 class="mb-2 text-lg font-bold text-gray-900">
+                reiciendis consectetur nulla
+              </h5>
+              <p class="mb-2 text-sm text-gray-700">
+                Nemo nesciunt rerum magni impedit doloremque ab do...
+              </p>
+              <p class="mb-3 text-lg font-bold text-gray-900">
+                Prix: 300 000 FCFA
+              </p>
+              <div class="flex gap-2">
+                <button
+                  type="button"
+                  class="text-white bg-red-600 hover:bg-red-700 focus:ring-4 focus:ring-red-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Supprimer
+                </button>
+                <button
+                  type="button"
+                  onclick="window.location.href='modification.html'"
+                  class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Modifier
+                </button>
+              </div>
+            </div>
+
+            <!-- Offer Card 2 -->
+            <div class="bg-white border border-gray-200 rounded-lg shadow p-4">
+              <h5 class="mb-2 text-lg font-bold text-gray-900">
+                Studio Mbadon
+              </h5>
+              <p class="mb-2 text-sm text-gray-700">Bien situé...</p>
+              <p class="mb-3 text-lg font-bold text-gray-900">
+                Prix: 150 000 FCFA
+              </p>
+              <div class="flex gap-2">
+                <button
+                  type="button"
+                  class="text-white bg-red-600 hover:bg-red-700 focus:ring-4 focus:ring-red-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Supprimer
+                </button>
+                <button
+                  type="button"
+                  onclick="window.location.href='modification.html'"
+                  class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Modifier
+                </button>
+              </div>
+            </div>
+
+            <!-- Offer Card 3 -->
+            <div class="bg-white border border-gray-200 rounded-lg shadow p-4">
+              <h5 class="mb-2 text-lg font-bold text-gray-900">
+                3 pièces Angré 8e tranche
+              </h5>
+              <p class="mb-2 text-sm text-gray-700">
+                Bien situé et avec beaucoup d'avantages...
+              </p>
+              <p class="mb-3 text-lg font-bold text-gray-900">
+                Prix: 800 000 FCFA
+              </p>
+              <div class="flex gap-2">
+                <button
+                  type="button"
+                  class="text-white bg-red-600 hover:bg-red-700 focus:ring-4 focus:ring-red-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Supprimer
+                </button>
+                <button
+                  type="button"
+                  onclick="window.location.href='modification.html'"
+                  class="text-white bg-blue-600 hover:bg-blue-700 focus:ring-4 focus:ring-blue-300 font-medium rounded-lg text-xs px-3 py-1.5"
+                >
+                  Modifier
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-16">
+      <div class="w-full max-w-screen-xl mx-auto p-4 md:py-8">
+        <span class="block text-sm text-gray-500 text-center">
+          © 2026 BabiBNB. Tous droits réservés.
+        </span>
+      </div>
+    </footer>
+
+    <!-- Flowbite JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/flowbite@2.5.1/dist/flowbite.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html> 
